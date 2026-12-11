@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to Use – Remotely - TV Remote</title>
+<meta name="description" content="A simple, step-by-step guide to using Remotely - TV Remote on your iPhone or iPad.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f0;--fg:#1c1a17;--muted:#5a554d;--accent:#8a6519;--accent-bg:#f3e7cc;--card:#ffffff;--line:#e3dccd;--tip:#eef5ea;--tip-line:#bcd7b0;--warn:#fbefe6;--warn-line:#e9c3a4}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0d0c;--fg:#f3efe8;--muted:#b3ac9f;--accent:#e2b866;--accent-bg:#2a2216;--card:#171614;--line:#2c2925;--tip:#16211a;--tip-line:#2f4a35;--warn:#251a13;--warn-line:#5a3d27}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:19px/1.7 Inter,-apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:32px max(20px,env(safe-area-inset-right)) 72px max(20px,env(safe-area-inset-left))}
+a{color:var(--accent)}
+header nav{display:flex;gap:18px;flex-wrap:wrap;font-size:16px}
+header nav a{text-decoration:none;font-weight:600}
+h1{font-size:2.4rem;line-height:1.15;margin:.6em 0 .2em;text-wrap:balance}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 24px;max-width:40em}
+h2{font-size:1.65rem;line-height:1.25;margin:0 0 6px;text-wrap:balance}
+h3{font-size:1.2rem;margin:26px 0 6px}
+p{margin:0 0 14px;max-width:42em}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:8px 0 36px}
+.toc h2{font-size:1.2rem;margin-bottom:10px}
+.toc ol{margin:0;padding-left:1.4em;columns:2;column-gap:32px}
+.toc li{margin:4px 0;break-inside:avoid}
+.toc a{font-weight:600;text-decoration:none}
+section{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 26px 18px;margin:0 0 26px;scroll-margin-top:16px}
+.part{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start}
+.grid.wide{grid-template-columns:minmax(0,1fr) 320px}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:26px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:8px;text-align:center}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:8px 0 16px}
+ol.steps>li{counter-increment:s;position:relative;padding:2px 0 14px 58px;min-height:46px}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--accent-bg);color:var(--accent);font-weight:800;font-size:1.15rem;display:flex;align-items:center;justify-content:center;border:2px solid var(--accent)}
+ul.plain{padding-left:1.2em;margin:6px 0 14px} ul.plain li{margin:6px 0}
+.keys{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:10px 0 18px;padding:0;list-style:none}
+.keys li{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 12px;line-height:1.45}
+.num{flex:0 0 34px;height:34px;border-radius:50%;background:#e0ba6e;color:#1a140a;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1rem;margin-top:1px}
+.keys .k{display:block;font-weight:700}
+.tip,.note{border-radius:14px;padding:12px 16px;margin:12px 0 16px;max-width:42em}
+.tip{background:var(--tip);border:1px solid var(--tip-line)}
+.note{background:var(--warn);border:1px solid var(--warn-line)}
+.tip strong,.note strong{display:block;margin-bottom:2px}
+table{border-collapse:collapse;width:100%;margin:8px 0 16px;font-size:.95em}
+.tablewrap{overflow-x:auto}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.say{display:inline-block;background:var(--accent-bg);color:var(--fg);border-radius:999px;padding:2px 12px;margin:3px 4px 3px 0;font-weight:600;font-size:.95em}
+.top{display:inline-block;margin-top:6px;font-size:.9rem;text-decoration:none;font-weight:600}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:720px){
+  body{font-size:18px}
+  h1{font-size:2rem}
+  .grid,.grid.wide{grid-template-columns:minmax(0,1fr)}
+  .grid figure{max-width:300px;margin:6px auto 14px;order:-1}
+  .toc ol{columns:1}
+  section{padding:22px 18px 12px}
+}
+</style></head><body><main id="top">
+<header><nav><a href="index.html">Remotely - TV Remote</a><a href="how-to-use.html">How to Use</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav></header>
+
+<h1>How to Use Remotely</h1>
+<p class="lead">This guide shows you, step by step, how to use your iPhone or iPad as a TV remote. Take it slowly. You can always come back to this page.</p>
+
+<div class="toc"><h2>What’s in this guide</h2><ol>
+<li><a href="#need">What you need</a></li>
+<li><a href="#setup">First time setup</a></li>
+<li><a href="#connect">Connect to your TV</a></li>
+<li><a href="#plans">Plans and free trial</a></li>
+<li><a href="#remote">The buttons on the remote</a></li>
+<li><a href="#pads">Touchpad and number pad</a></li>
+<li><a href="#apps">Open your TV apps</a></li>
+<li><a href="#type">Type on your TV</a></li>
+<li><a href="#voice">Talk to your TV</a></li>
+<li><a href="#cast">Show photos and videos on TV</a></li>
+<li><a href="#tvs">Your list of TVs</a></li>
+<li><a href="#poweron">Turn your TV on</a></li>
+<li><a href="#look">Change how it looks</a></li>
+<li><a href="#help">If something goes wrong</a></li>
+<li><a href="#contact">Get help from us</a></li>
+</ol></div>
+
+<section id="need"><span class="part">Part 1</span><h2>What you need</h2>
+<ul class="plain">
+<li><b>A smart TV or streaming box.</b> Remotely works with Samsung TVs, LG TVs, Google TV and Android TV (including Chromecast with Google TV and Sony Google TV sets), Amazon Fire TV, Roku TVs and players, and Vizio TVs.</li>
+<li><b>Your home Wi-Fi.</b> Your TV and your iPhone (or iPad) must use <b>the same Wi-Fi</b>. A “guest” Wi-Fi will not work.</li>
+<li><b>Your TV turned on.</b> Use the TV’s own remote to turn it on the first time.</li>
+</ul>
+<div class="tip"><strong>Good to know</strong>Some routers have two Wi-Fi names, for example “Home” and “Home-5G”. Put your phone and TV on the <b>same one</b>.</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="setup"><span class="part">Part 2</span><h2>First time setup</h2>
+<p>The first time you open Remotely, a short guide walks you through setup. Just follow it.</p>
+<ol class="steps">
+<li><b>Open Remotely.</b> Tap <b>Get Started</b>.</li>
+<li><b>Allow Local Network.</b> Your iPhone will ask: “Allow Remotely to find devices on local networks?” Tap <b>Allow</b>. The app cannot find your TV without this.</li>
+<li><b>Turn on your TV.</b> Make sure it is on and using the same Wi-Fi. Tap <b>Continue</b>.</li>
+<li><b>Wait a few seconds.</b> The app looks for TVs in your home.</li>
+<li><b>Choose your TV</b> from the list.</li>
+<li><b>Say yes on the TV</b> (or type a code). See the next part for your TV brand.</li>
+</ol>
+<div class="note"><strong>Did you tap “Don’t Allow” by mistake?</strong>No problem. Open the iPhone <b>Settings</b> app → <b>Privacy &amp; Security</b> → <b>Local Network</b> → turn on <b>Remotely - TV Remote</b>.</div>
+<p>Want to see the setup guide again later? In the app, go to <b>Settings</b> → <b>Replay Setup Walkthrough</b>.</p>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="connect"><span class="part">Part 3</span><h2>Connect to your TV</h2>
+<p>The first time you connect, your TV asks if it’s OK. This keeps strangers from controlling your TV. You only do this once.</p>
+<div class="tablewrap"><table>
+<tr><th>Your TV</th><th>What to do</th></tr>
+<tr><td><b>Samsung</b></td><td>A message pops up on the TV. Use the <b>TV’s own remote</b> to choose <b>Allow</b>.</td></tr>
+<tr><td><b>LG</b></td><td>A message pops up on the TV. Use the TV’s own remote to <b>accept</b> it. If the TV shows a code, type that code into the app.</td></tr>
+<tr><td><b>Fire TV</b></td><td>A code (numbers) shows on the TV. Type the code into the app and tap the button to confirm.</td></tr>
+<tr><td><b>Google TV / Android TV</b></td><td>A code shows on the TV. Type it into the app.</td></tr>
+<tr><td><b>Vizio</b></td><td>A code shows on the TV. Type it into the app.</td></tr>
+<tr><td><b>Roku</b></td><td>Nothing to do. It connects by itself.</td></tr>
+</table></div>
+<div class="tip"><strong>Be quick</strong>The message on the TV goes away after a little while. If you miss it, go to the <b>TVs</b> tab and tap your TV again.</div>
+<p>When it works, the top of the remote shows your TV’s name and a green dot that says <b>Connected</b>.</p>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="plans"><span class="part">Part 4</span><h2>Plans and free trial</h2>
+<p>Remotely is free to download. To use the remote and casting, you choose a plan:</p>
+<ul class="plain">
+<li><b>Monthly</b> or <b>Yearly</b>: new subscribers get <b>3 days free</b> to try it.</li>
+<li><b>Lifetime</b>: pay once, and keep it.</li>
+</ul>
+<p>The plans screen opens after setup. You can also open it any time by tapping a button on the Remote tab before you have a plan.</p>
+<ul class="plain">
+<li><b>Free trial:</b> you are not charged during the 3 days. If you don’t want to keep it, cancel at least 24 hours before the trial ends.</li>
+<li><b>To cancel:</b> open the iPhone <b>Settings</b> app → tap <b>your name</b> at the top → <b>Subscriptions</b> → <b>Remotely</b> → <b>Cancel</b>.</li>
+<li><b>New phone?</b> In Remotely, go to <b>Settings</b> → <b>Restore Purchase</b>. Your plan comes back for free.</li>
+</ul>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="remote"><span class="part">Part 5</span><h2>The buttons on the remote</h2>
+<p>Tap <b>Remote</b> at the bottom of the screen. Each number on the picture matches a number in the list.</p>
+<div class="grid wide">
+<ul class="keys">
+<li><span class="num">1</span><span><span class="k">Power</span>Turns the TV off. Some TVs can also be turned on (see Part 12).</span></li>
+<li><span class="num">2</span><span><span class="k">Input</span>Switches the TV to another input, like HDMI 1 or HDMI 2.</span></li>
+<li><span class="num">3</span><span><span class="k">Volume</span>Top part: louder. Bottom part: quieter.</span></li>
+<li><span class="num">4</span><span><span class="k">Mute</span>Turns the sound off. Tap again to turn it back on.</span></li>
+<li><span class="num">5</span><span><span class="k">Channel</span>Top part: next channel. Bottom part: last channel.</span></li>
+<li><span class="num">6</span><span><span class="k">Keyboard</span>Type words on the TV (see Part 8).</span></li>
+<li><span class="num">7</span><span><span class="k">Change pad</span>Switches the middle area between arrows, touchpad and number pad (see Part 6).</span></li>
+<li><span class="num">8</span><span><span class="k">Arrows and OK</span>Tap the arrows to move around the TV screen. Tap <b>OK</b> to choose.</span></li>
+<li><span class="num">9</span><span><span class="k">Back</span>Goes back one screen.</span></li>
+<li><span class="num">10</span><span><span class="k">Home</span>Goes to the TV’s home screen.</span></li>
+<li><span class="num">11</span><span><span class="k">Microphone</span>Press and hold, then talk (see Part 9).</span></li>
+<li><span class="num">12</span><span><span class="k">Rewind, Play/Pause, Fast forward</span>Control what is playing. Hold rewind or fast forward to keep skipping.</span></li>
+<li><span class="num">13</span><span><span class="k">TV Settings</span>Opens the TV’s own settings menu.</span></li>
+<li><span class="num">14</span><span><span class="k">All Apps</span>Shows every app on your TV (see Part 7).</span></li>
+<li><span class="num">15</span><span><span class="k">Apps bar</span>Tap an app to open it on the TV. Swipe left to see more.</span></li>
+<li><span class="num">16</span><span><span class="k">Tabs</span><b>TVs</b>, <b>Remote</b>, <b>Casting</b> and <b>Settings</b>. Tap one to go there.</span></li>
+</ul>
+<figure><img src="images/remote.jpg" alt="The Remote screen with numbered labels on each button" width="620" height="1344"><figcaption>The Remote screen</figcaption></figure>
+</div>
+<div class="tip"><strong>Don’t see a button?</strong>Each TV brand allows different buttons. The app only shows the buttons your TV understands.</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="pads"><span class="part">Part 6</span><h2>Touchpad and number pad</h2>
+<p>The middle of the remote can change. Tap the <b>change pad</b> button (button 7, top right of the middle area) to switch:</p>
+<p><b>Arrows</b> → <b>Touchpad</b> → <b>Number pad</b> → back to <b>Arrows</b>.</p>
+<div class="grid">
+<div>
+<h3>Touchpad</h3>
+<ul class="plain">
+<li><b>Slide your finger</b> up, down, left or right to move on the TV.</li>
+<li><b>Slide and keep holding</b> to keep moving. Hold longer to go faster.</li>
+<li><b>Tap</b> to choose (same as OK).</li>
+</ul>
+<p>You can change how fast it moves in <b>Settings</b> → <b>Touchpad Navigation Speed</b>.</p>
+</div>
+<figure><img src="images/touchpad.jpg" alt="The touchpad on the Remote screen" width="620" height="1344" loading="lazy"><figcaption>The touchpad</figcaption></figure>
+</div>
+<div class="grid">
+<div>
+<h3>Number pad</h3>
+<ul class="plain">
+<li><b>Numbers 0 to 9:</b> type a channel number, like 4 then 7 for channel 47.</li>
+<li><b>Red, green, yellow and blue:</b> the colored buttons some TV menus ask you to press.</li>
+<li><b>Saved Channels:</b> save the channels you like and open them with one tap.</li>
+</ul>
+</div>
+<figure><img src="images/numberpad.jpg" alt="The number pad with color buttons and Saved Channels" width="620" height="1344" loading="lazy"><figcaption>The number pad</figcaption></figure>
+</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="apps"><span class="part">Part 7</span><h2>Open your TV apps</h2>
+<div class="grid">
+<div>
+<p>The <b>Apps bar</b> at the bottom of the Remote tab shows apps from your TV.</p>
+<ol class="steps">
+<li><b>Tap an app</b> in the Apps bar. It opens on your TV.</li>
+<li>Want more? <b>Tap All Apps</b> to see every app.</li>
+<li><b>Tap the pin</b> next to an app to keep it in the Apps bar.</li>
+<li><b>Tap the arrows button</b> at the top to put your pinned apps in the order you like.</li>
+<li><b>Use the search box</b> at the bottom to find an app by name.</li>
+</ol>
+<div class="tip"><strong>Google TV</strong>Google TV does not share its list of apps, so you’ll see popular apps instead.</div>
+<p>App missing? In All Apps, tap <b>Refresh Discovered Apps</b>.</p>
+</div>
+<figure><img src="images/allapps.jpg" alt="The All Apps list with pins next to each app" width="620" height="1344" loading="lazy"><figcaption>All Apps</figcaption></figure>
+</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="type"><span class="part">Part 8</span><h2>Type on your TV</h2>
+<div class="grid">
+<div>
+<p>Typing with a TV remote is slow. Use your phone’s keyboard instead.</p>
+<ol class="steps">
+<li>On the TV, <b>go to a search box</b> first (for example, the TV’s search).</li>
+<li>In Remotely, <b>tap the keyboard button</b> (button 6).</li>
+<li><b>Type</b>. The letters show up on your TV.</li>
+<li>Tap the <b>blue arrow key</b> to search, or <b>‹</b> to go back to the remote.</li>
+</ol>
+<div class="note"><strong>Some apps don’t allow it</strong>Some streaming apps, like YouTube or Netflix, use their own keyboard on the TV and do not accept typing from phone apps. This happens most on LG and Samsung TVs. There, use the arrows and OK, or the app’s own voice search.</div>
+</div>
+<figure><img src="images/keyboard.jpg" alt="The keyboard screen for typing to your TV" width="620" height="1344" loading="lazy"><figcaption>Typing to your TV</figcaption></figure>
+</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="voice"><span class="part">Part 9</span><h2>Talk to your TV</h2>
+<ol class="steps">
+<li><b>Press and hold</b> the microphone button (button 11).</li>
+<li><b>Say what you want</b>, in English.</li>
+<li><b>Let go.</b> The TV does it.</li>
+</ol>
+<p>The first time, your iPhone asks to use the microphone and speech recognition. Tap <b>Allow</b>.</p>
+<h3>Things you can say</h3>
+<p><span class="say">volume up</span><span class="say">louder</span><span class="say">mute</span><span class="say">channel up</span><span class="say">channel down</span><span class="say">play</span><span class="say">pause</span><span class="say">up</span><span class="say">down</span><span class="say">left</span><span class="say">right</span><span class="say">OK</span><span class="say">back</span><span class="say">home</span><span class="say">turn off</span><span class="say">red</span><span class="say">open Netflix</span><span class="say">open YouTube</span></p>
+<p>Say a number to repeat: <span class="say">volume up three times</span> <span class="say">channel up twice</span></p>
+<div class="tip"><strong>Your voice stays private</strong>Your words are turned into text on your phone. Only the command goes to the TV. Your voice is not sent to the TV or to us.</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="cast"><span class="part">Part 10</span><h2>Show photos and videos on TV</h2>
+<div class="grid">
+<div>
+<ol class="steps">
+<li>Tap <b>Casting</b> at the bottom of the screen.</li>
+<li>The first time, tap <b>Allow</b> so Remotely can see your photos. You can choose “Limit Access” to pick only some photos.</li>
+<li><b>Tap a photo or video</b> in the Media Library. It shows on your TV.</li>
+<li>Use the <b>back</b> and <b>next</b> buttons under the picture to go to the last or next one.</li>
+<li>Tap the word next to Media Library (like <b>Favorites</b> or <b>Recents</b>) to pick a different album.</li>
+</ol>
+<div class="tip"><strong>Picture looks slow?</strong>Tap the quality button at the top (for example, <b>Low Resolution</b>) to change it. Lower quality loads faster.</div>
+<p>Your photos go straight from your phone to your TV over your Wi-Fi. They are not uploaded to the internet.</p>
+</div>
+<figure><img src="images/casting.jpg" alt="The Casting screen with a photo selected" width="620" height="1348" loading="lazy"><figcaption>Casting a photo</figcaption></figure>
+</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="tvs"><span class="part">Part 11</span><h2>Your list of TVs</h2>
+<div class="grid">
+<div>
+<p>Tap <b>TVs</b> at the bottom of the screen.</p>
+<ul class="plain">
+<li><b>My TVs</b> are TVs you have used before. A green check means you are connected to that one.</li>
+<li><b>Available TVs</b> are other TVs the app found in your home.</li>
+<li><b>Tap a TV</b> to connect to it.</li>
+<li><b>Tap Scan Again</b> to look for TVs again.</li>
+<li><b>Press and hold a TV</b> in My TVs to <b>Rename</b> it or <b>Remove</b> it.</li>
+<li>TV not in the list? Tap <b>Can’t find your device?</b> for help.</li>
+</ul>
+</div>
+<figure><img src="images/tvs.jpg" alt="The TVs screen listing saved and available TVs" width="620" height="1344" loading="lazy"><figcaption>Your TVs</figcaption></figure>
+</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="poweron"><span class="part">Part 12</span><h2>Turn your TV on</h2>
+<p>Many TVs can be turned on from the app. For this to work, two things must be true:</p>
+<ol class="steps">
+<li><b>A setting on the TV is on.</b> It has different names, like <b>Wake on LAN</b>, <b>Wake on Wi-Fi</b>, <b>Network Standby</b>, <b>Fast Start</b> or, on Samsung, <b>Power On with Mobile</b>. Look in the TV’s Settings, often under Network or General.</li>
+<li><b>You connected once while the TV was on.</b> That is how the app learns your TV.</li>
+</ol>
+<p>Then, when the TV is off, open Remotely and tap your TV. The app tries to wake it up.</p>
+<div class="note"><strong>Some TVs can’t</strong>Some TVs turn off their Wi-Fi when they are off. No app can turn those on. Use the TV’s own remote, then connect.</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="look"><span class="part">Part 13</span><h2>Change how it looks</h2>
+<div class="grid">
+<div>
+<p>Tap <b>Settings</b> at the bottom of the screen.</p>
+<ul class="plain">
+<li><b>Themes:</b> pick a remote style. <b>Standard</b> has all the buttons. <b>Retro</b> has a classic keypad and color buttons. <b>Modern</b> is simple and clean.</li>
+<li><b>Enable Landscape Layout</b> (in Themes): let the remote turn sideways when you turn your phone.</li>
+<li><b>App Icon:</b> choose a different icon for your Home Screen.</li>
+<li><b>Remote Haptics:</b> turn the small buzz you feel when you tap a button on or off.</li>
+</ul>
+</div>
+<figure><img src="images/themes.jpg" alt="The Themes screen with Standard, Retro and Modern" width="620" height="1344" loading="lazy"><figcaption>Themes</figcaption></figure>
+</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="help"><span class="part">Part 14</span><h2>If something goes wrong</h2>
+<h3>The app can’t find my TV</h3>
+<ul class="plain">
+<li>Is the TV <b>on</b>?</li>
+<li>Are the phone and TV on the <b>same Wi-Fi</b>? Not a guest Wi-Fi?</li>
+<li>Is <b>Local Network</b> allowed? (iPhone Settings → Privacy &amp; Security → Local Network → Remotely.)</li>
+<li>Tap <b>Scan Again</b> on the TVs tab.</li>
+<li>Still nothing? Your router may have a setting called <b>AP Isolation</b> or <b>Client Isolation</b>. It stops devices from talking to each other. Ask the person who set up your Wi-Fi to turn it off.</li>
+</ul>
+<h3>It finds my TV but won’t connect</h3>
+<ul class="plain">
+<li>Look at the TV screen. Is it asking you to <b>Allow</b> or showing a <b>code</b>? See Part 3.</li>
+<li>Tap your TV again on the TVs tab to try again.</li>
+</ul>
+<h3>My Samsung TV keeps asking to allow the app</h3>
+<p>On the TV: Settings → General (or Connection) → External Device Manager → Device Connection Manager → set <b>Access Notification</b> to <b>First Time Only</b>.</p>
+<h3>Buttons do nothing</h3>
+<ul class="plain">
+<li>The TV may have gone to sleep. Go to the TVs tab and tap your TV.</li>
+<li><b>Roku:</b> on the TV, go to Settings → System → Advanced system settings → <b>Control by mobile apps</b> and turn it on.</li>
+</ul>
+<h3>It keeps disconnecting</h3>
+<p>Wi-Fi may be weak. Move closer to your Wi-Fi router, and keep the TV on while you use it.</p>
+<div class="tip"><strong>More answers in the app</strong>Go to <b>Settings</b> → <b>FAQs</b>. You can search for your problem there.</div>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<section id="contact"><span class="part">Part 15</span><h2>Get help from us</h2>
+<p>We are happy to help. Email us at <a href="mailto:remotelytvremote@gmail.com">remotelytvremote@gmail.com</a>, or in the app go to <b>Settings</b> → <b>Contact Us</b>.</p>
+<p>Please tell us your <b>TV brand and model</b> (for example, “Samsung 55-inch 8 Series”) and what happened. It helps us fix it faster.</p>
+<p>Enjoying Remotely? You can rate it in <b>Settings</b> → <b>Rate Us</b>. Thank you!</p>
+<a class="top" href="#top">↑ Back to the top</a></section>
+
+<footer>Riena Pearl Joseph · Contact: <a href="mailto:remotelytvremote@gmail.com">remotelytvremote@gmail.com</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a><br>Remotely is an independent app and is not affiliated with or endorsed by Samsung, LG, Google, Amazon, Roku, Vizio or Sony. All trademarks belong to their owners.</footer>
+</main></body></html>
